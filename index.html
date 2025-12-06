@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Alerte</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: black;
+      color: #ff4c4c;
+      font-family: 'Courier New', monospace;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      animation: glitch-bg 1s infinite alternate;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      animation: flicker 1s infinite alternate;
+    }
+
+    p {
+      margin-top: 1em;
+      font-size: 1.5em;
+      color: white;
+    }
+
+    button {
+      margin-top: 2em;
+      background: #ff4c4c;
+      color: white;
+      font-size: 1em;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 6px;
+      box-shadow: 0 0 10px red;
+    }
+
+    button:hover {
+      background: white;
+      color: red;
+      box-shadow: 0 0 15px white;
+    }
+
+    @keyframes flicker {
+      0% { opacity: 1; }
+      50% { opacity: 0.6; transform: scale(1.02); }
+      100% { opacity: 1; }
+    }
+
+    @keyframes glitch-bg {
+      0% { background: #000000; }
+      100% { background: #1a0000; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>⚠️ OOPS ! Vous venez de vous faire pirater ⚠️</h1>
+    <p>
+      Mais ne vous inquiétez pas, <strong>ceci est un exercice</strong>.<br>
+      Cette simulation est conçue pour vous sensibiliser à la cybersécurité.
+    </p>
+    <button onclick="window.close()">Fermer</button>
+  </div>
+</body>
+</html>
+Index.html
+Affichage de Index.html en cours...
